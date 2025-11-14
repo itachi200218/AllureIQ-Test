@@ -1,0 +1,72 @@
+    <html>
+    <head>
+    <meta charset='UTF-8'>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background:#f5f7fa; padding:25px; }
+        h2 { color:#0078D7; margin-bottom:5px; }
+        h3 { color:#333; }
+        .timestamp { color:#666; font-size:14px; margin-bottom:12px; }
+        .card {
+            background:#fff; border-radius:12px; padding:20px; margin-bottom:20px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+        }
+        .summary { border-left:6px solid #0078D7; }
+        .issues { border-left:6px solid #DC3545; }
+        .rootcause { border-left:6px solid #FFC107; }
+        .suggestions { border-left:6px solid #28A745; }
+        .endpoints { border-left:6px solid #6C63FF; }
+        .errors { border-left:6px solid #FF5733; }
+        ul { padding-left:20px; }
+        li { margin:6px 0; line-height:1.6; }
+        .endpoint-list li::before { content: "🌐 "; }
+        .issue-list li::before { content: "⚠️ "; }
+        .suggestion-list li::before { content: "💡 "; }
+        .rootcause-list li::before { content: "🧠 "; }
+        .error-list li::before { content: "❌ "; }
+        details { margin-bottom:15px; }
+        summary { cursor:pointer; font-weight:600; }
+        .comparison { color:#222; font-size:15px; margin-bottom:12px; line-height:1.5; }
+    </style>
+    </head>
+    <body>
+        <h2>🤖 AI Test Intelligence Report — Unified View</h2>
+        <div class='timestamp'>🕒 Generated: 2025-11-12T23:18:37.212036200</div>
+
+        <div class='card summary'>
+            <h3>🧾 Overall Summary</h3>
+            <p>The testing covered a total of 5 unique APIs related to job postings, resulting in a 100% success rate with all operations performing as expected. The tests included complete CRUD operations (Create, Read, Update, Delete) without issues across the endpoints, and no integration endpoints were specifically tested.</p>
+        </div>
+
+        <div class='card issues'>
+            <h3>⚠️ Key Issues</h3>
+            <ul class='issue-list'>📊 No API executions found in MongoDB (ai_executions).</ul>
+        </div>
+
+        <div class='card rootcause'>
+            <h3>🧠 Technical Root Cause Insights</h3>
+            <ul class='rootcause-list'><li>- No failures or errors were encountered during the test runs.</li></ul>
+        </div>
+
+        <div class='card suggestions'>
+            <h3>💡 Suggestions</h3>
+            <ul class='suggestion-list'><li>- Not applicable as there were no issues identified in the API responses.</li></ul>
+        </div>
+
+        <div class='card endpoints'>
+            <h3>🌐 Endpoints Tested</h3>
+            <ul class='endpoint-list'><li>- Implement Rate Limiting: To ensure fairness and prevent abuse, consider setting limits on how often an endpoint can be accessed.</li><li>- Response Time Monitoring: Introduce metrics for response time analysis to track performance trends over time.</li><li>- Enhanced Input Validation: Even though no errors were found, ensure robust validation for future inputs to prevent potential issues with invalid data in production.</li></ul>
+        </div>
+
+        <div class='card errors'>
+            <h3>❌ Error Breakdown</h3>
+            <details open>
+                <summary>Click to view error logs</summary>
+                <pre><li>- GET `https://student-job-tracker-1-q8rh.onrender.com/api/jobs` → 200: Successfully retrieved job listings.</li><li>- POST `https://student-job-tracker-1-q8rh.onrender.com/api/jobs` → 201: Successfully created a new job entry.</li><li>- PUT `https://student-job-tracker-1-q8rh.onrender.com/api/jobs/6911db6ccd129e327c77221a` → 200: Successfully updated the job entry.</li><li>- DELETE `https://student-job-tracker-1-q8rh.onrender.com/api/jobs/69125ac800b6e6ad4d07efc5` → 200: Successfully deleted the job entry.</li></pre>
+            </details>
+        </div>
+
+        <hr style='margin-top:30px;'>
+        <p style='color:#555;'>✅ AI summary generated and stored successfully.</p>
+    </body>
+    </html>
+

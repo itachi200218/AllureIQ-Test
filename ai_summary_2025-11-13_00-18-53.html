@@ -1,0 +1,72 @@
+    <html>
+    <head>
+    <meta charset='UTF-8'>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background:#f5f7fa; padding:25px; }
+        h2 { color:#0078D7; margin-bottom:5px; }
+        h3 { color:#333; }
+        .timestamp { color:#666; font-size:14px; margin-bottom:12px; }
+        .card {
+            background:#fff; border-radius:12px; padding:20px; margin-bottom:20px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+        }
+        .summary { border-left:6px solid #0078D7; }
+        .issues { border-left:6px solid #DC3545; }
+        .rootcause { border-left:6px solid #FFC107; }
+        .suggestions { border-left:6px solid #28A745; }
+        .endpoints { border-left:6px solid #6C63FF; }
+        .errors { border-left:6px solid #FF5733; }
+        ul { padding-left:20px; }
+        li { margin:6px 0; line-height:1.6; }
+        .endpoint-list li::before { content: "🌐 "; }
+        .issue-list li::before { content: "⚠️ "; }
+        .suggestion-list li::before { content: "💡 "; }
+        .rootcause-list li::before { content: "🧠 "; }
+        .error-list li::before { content: "❌ "; }
+        details { margin-bottom:15px; }
+        summary { cursor:pointer; font-weight:600; }
+        .comparison { color:#222; font-size:15px; margin-bottom:12px; line-height:1.5; }
+    </style>
+    </head>
+    <body>
+        <h2>🤖 AI Test Intelligence Report — Unified View</h2>
+        <div class='timestamp'>🕒 Generated: 2025-11-13T00:18:53.530280500</div>
+
+        <div class='card summary'>
+            <h3>🧾 Overall Summary</h3>
+            <p>A total of 13 unique APIs were tested, with a 100% success rate across all requests. The performance was stable, and all operations—including authentication and CRUD (Create, Read, Update, Delete)—were executed without issues.</p>
+        </div>
+
+        <div class='card issues'>
+            <h3>⚠️ Key Issues</h3>
+            <ul class='issue-list'>📊 No API executions found in MongoDB (ai_executions).</ul>
+        </div>
+
+        <div class='card rootcause'>
+            <h3>🧠 Technical Root Cause Insights</h3>
+            <ul class='rootcause-list'><li>- No significant failures reported (all endpoints returned 200 status codes).</li></ul>
+        </div>
+
+        <div class='card suggestions'>
+            <h3>💡 Suggestions</h3>
+            <ul class='suggestion-list'><li>- No issues to detail as the tests resulted in successful responses.</li></ul>
+        </div>
+
+        <div class='card endpoints'>
+            <h3>🌐 Endpoints Tested</h3>
+            <ul class='endpoint-list'><li>- Increase Test Coverage: Consider adding tests for edge cases, such as invalid authentication attempts or data constraints.</li><li>- Validation Checks: Implement validation for inputs in API requests to ensure robustness against malformed data.</li><li>- Retry Logic: For critical requests, consider adding logic to retry on transient failures for enhanced resilience.</li></ul>
+        </div>
+
+        <div class='card errors'>
+            <h3>❌ Error Breakdown</h3>
+            <details open>
+                <summary>Click to view error logs</summary>
+                <pre><li>- `POST /api/auth/register` → 200 | User registration successful.</li><li>- `POST /api/auth/login` → 200 | Login successful; token issued.</li><li>- `GET /api/auth/check` → 200 | Authentication status checked successfully.</li><li>- `GET /api/auth/logout` → 200 | User logged out successfully.</li><li>- `GET /api/auth/users` → 200 | User list retrieved successfully.</li><li>- `POST /api/auth/forgot-username` → 200 | Forgot username process initiated.</li><li>- `POST /api/auth/reset-password` → 200 | Password reset required.</li><li>- `GET /api/auth/profile/admin_1762973313667` → 200 | User profile retrieved successfully.</li><li>- `GET /api/users` → 200 | All users retrieved successfully.</li><li>- `GET /api/dashboard/stats` → 200 | Dashboard stats fetched successfully.</li><li>- `GET /api/admin/gemini/users` → 200 | Admin users retrieved successfully.</li><li>- `GET /api/users/1` → 200 | Specific user fetched successfully.</li><li>- `DELETE /api/users/1` → 200 | User successfully deleted.</li></pre>
+            </details>
+        </div>
+
+        <hr style='margin-top:30px;'>
+        <p style='color:#555;'>✅ AI summary generated and stored successfully.</p>
+    </body>
+    </html>
+
